@@ -57,4 +57,7 @@
 * GarageCars         1
 * SaleType           1
 
-Drop these columns completely, because there’s too little information to use:
+Drop these columns completely, because there’s too little information to use: _PoolQC, MiscFeature, Alley, Fence_
+
+
+
