@@ -56,3 +56,5 @@
 * GarageArea         1
 * GarageCars         1
 * SaleType           1
+
+Drop these columns completely, because there’s too little information to use:
