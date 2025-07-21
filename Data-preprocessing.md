@@ -108,7 +108,7 @@
 
 * SaleType: 1
 
-## Data Cleaning Actions
+## Handling Missing Values
 
 1. Dropped columns: _PoolQC, MiscFeature, Alley, Fence_
 
@@ -119,6 +119,13 @@
 1. Filled missing categorical values with **mode** (most frequent value)
 
 1. Filled missing numeric features with **median**
+
+
+## **Encoding Categorical Variables:** Ordinal and Nominal Features
+
+1. Ordinal encoding was applied to categorical features with a meaningful order (e.g., quality ratings like Ex, Gd, TA, Fa, Po), converting them into numerical scales reflecting their rank.
+
+1. One-hot encoding was used for nominal (non-ordered) categorical features, creating binary indicator variables for each unique category to avoid introducing artificial order.
 
 
 
